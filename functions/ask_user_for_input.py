@@ -1,7 +1,8 @@
 from google.genai import types
 
 
-def ask_user_for_input(question):
+def ask_user_for_input(question, **kwargs):
+    print(kwargs)
     response = input(f"Model has a question: {question}\n")
     return response
 

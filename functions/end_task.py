@@ -1,8 +1,11 @@
 from google.genai import types
 
-def end_task(message="Task Complete"):
+
+def end_task(message="Task Complete", **kwargs):
+    print(kwargs)
     print(f"{message}")
-    return True
+    return False
+
 
 schema_end_task = types.FunctionDeclaration(
     name="end_task",
@@ -17,4 +20,3 @@ schema_end_task = types.FunctionDeclaration(
         },
     ),
 )
-~
