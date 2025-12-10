@@ -44,7 +44,7 @@ def generate_content_loop(client, messages, verbose, max_iterations=20):
             break
         try:
             response = client.models.generate_content(
-                model="gemini-2.0-flash-001",
+                model="gemini-2.5-flash",
                 contents=messages,
                 config=types.GenerateContentConfig(
                     tools=[available_functions], system_instruction=system_prompt
